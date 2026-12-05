@@ -1,0 +1,173 @@
+{
+ "id": "019bff90-0db1-702a-9539-024183edfd46",
+ "name": "Raikou GX",
+ "cardNumber": "SM121",
+ "set": {
+  "slug": "sm-promos",
+  "name": "SM Promos"
+ },
+ "variant": "Holofoil",
+ "rarity": "Promo",
+ "productType": "single",
+ "productFamily": "card",
+ "image": "https://cdn.poketrace.com/cards/c2e7035a72afb46d.webp",
+ "game": "pokemon",
+ "market": "US",
+ "currency": "USD",
+ "refs": {
+  "tcgplayerId": "164233",
+  "cardmarketId": null
+ },
+ "marketplaceUrls": {
+  "tcgplayer": "https://www.tcgplayer.com/product/164233",
+  "cardmarket": null,
+  "ebay": "https://www.ebay.com/sch/i.html?_nkw=Raikou+GX+SM+Promos+SM121+Holofoil&_sacat=0&_from=R40"
+ },
+ "prices": {
+  "ebay": {
+   "DAMAGED": {
+    "avg": 4.99,
+    "low": 4.99,
+    "high": 4.99,
+    "lastUpdated": "2026-11-08T00:00:00.000Z",
+    "avg1d": null,
+    "avg7d": null,
+    "avg30d": null,
+    "median3d": 4.99,
+    "median7d": 4.99,
+    "median30d": 4.99,
+    "saleCount": 10,
+    "approxSaleCount": true
+   },
+   "HEAVILY_PLAYED": {
+    "avg": 5,
+    "low": 5,
+    "high": 5,
+    "lastUpdated": "2026-11-15T00:00:00.000Z",
+    "avg1d": null,
+    "avg7d": null,
+    "avg30d": null,
+    "median3d": 5,
+    "median7d": 5,
+    "median30d": 5,
+    "saleCount": 5,
+    "approxSaleCount": true
+   },
+   "LIGHTLY_PLAYED": {
+    "avg": 6.99,
+    "low": 6.99,
+    "high": 6.99,
+    "lastUpdated": "2026-09-27T00:00:00.000Z",
+    "avg1d": null,
+    "avg7d": null,
+    "avg30d": null,
+    "median3d": 6.99,
+    "median7d": 6.99,
+    "median30d": 6.99,
+    "saleCount": 11,
+    "approxSaleCount": true
+   },
+   "MODERATELY_PLAYED": {
+    "avg": 5.94,
+    "low": 5.94,
+    "high": 5.94,
+    "lastUpdated": "2026-11-20T00:00:00.000Z",
+    "avg1d": 7,
+    "avg7d": 6.4700003,
+    "avg30d": 6.4700003,
+    "median3d": 5.94,
+    "median7d": 5.94,
+    "median30d": 6.47,
+    "saleCount": 1,
+    "approxSaleCount": true
+   },
+   "NEAR_MINT": {
+    "avg": 19.99,
+    "low": 19.99,
+    "high": 19.99,
+    "lastUpdated": "2026-12-04T00:00:00.000Z",
+    "avg1d": 7.5,
+    "avg7d": 13.22,
+    "avg30d": 13.22,
+    "median3d": 19.99,
+    "median7d": 13.745,
+    "median30d": 11.99,
+    "saleCount": 80,
+    "approxSaleCount": true
+   }
+  },
+  "tcgplayer": {
+   "DAMAGED": {
+    "avg": 2.6,
+    "low": 2.6,
+    "high": 2.6,
+    "lastUpdated": "2026-12-04T00:00:00.000Z",
+    "avg1d": 2.6,
+    "avg7d": 2.6,
+    "avg30d": 2.5890322,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 37,
+    "approxSaleCount": false
+   },
+   "HEAVILY_PLAYED": {
+    "avg": 4.24,
+    "low": 4.24,
+    "high": 4.24,
+    "lastUpdated": "2026-12-04T00:00:00.000Z",
+    "avg1d": 4.24,
+    "avg7d": 4.1585712,
+    "avg30d": 4.0603228,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 22,
+    "approxSaleCount": false
+   },
+   "LIGHTLY_PLAYED": {
+    "avg": 13.28,
+    "low": 13.28,
+    "high": 13.28,
+    "lastUpdated": "2026-12-04T00:00:00.000Z",
+    "avg1d": 13.28,
+    "avg7d": 13.28,
+    "avg30d": 12.88129,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 118,
+    "approxSaleCount": false
+   },
+   "MODERATELY_PLAYED": {
+    "avg": 5.03,
+    "low": 5.03,
+    "high": 5.03,
+    "lastUpdated": "2026-12-04T00:00:00.000Z",
+    "avg1d": 5.03,
+    "avg7d": 5.03,
+    "avg30d": 5.043871,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 61,
+    "approxSaleCount": false
+   },
+   "NEAR_MINT": {
+    "avg": 14.2,
+    "low": 13.24,
+    "high": 19.99,
+    "lastUpdated": "2026-12-04T00:00:00.000Z",
+    "avg1d": 13.48,
+    "avg7d": 13.531428,
+    "avg30d": 12.34129,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 523,
+    "approxSaleCount": false
+   }
+  }
+ },
+ "lastUpdated": "2026-12-04T22:58:28.175Z"
+}

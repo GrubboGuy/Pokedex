@@ -1,0 +1,479 @@
+{
+ "data": {
+  "id": "6aabd65c9d8e8ea4ae6cb16a",
+  "tcgPlayerId": "717609",
+  "setId": 24722,
+  "setName": "ME: 30th Celebration",
+  "name": "Mew - B/RGB",
+  "cardNumber": "B/RGB",
+  "totalSetNumber": null,
+  "rarity": "RGB Rare",
+  "cardType": "Pokemon",
+  "pokedexNumbers": [
+   151
+  ],
+  "hp": "60",
+  "stage": "Basic",
+  "attacks": [
+   "[PP] Psychic (10+)<br> This attack does 40 more damage for each Energy attached to your opponent's Active Pok\u00e9mon."
+  ],
+  "weakness": "Dx2",
+  "resistance": "F-30",
+  "retreatCost": "1",
+  "artist": "YOSHIROTTEN",
+  "pokemonType": "Psychic",
+  "energyType": [
+   "Psychic"
+  ],
+  "flavorText": "So rare that it is still said to be a mirage by many experts. Only a few people have seen it worldwide.",
+  "tcgPlayerUrl": "https://www.tcgplayer.com/product/717609",
+  "prices": {
+   "market": 3272.69,
+   "low": 3300,
+   "sellers": 14,
+   "listings": 22,
+   "recentSales": 0,
+   "primaryPrinting": "Holofoil",
+   "lastUpdated": "2026-12-04T12:01:22.171Z",
+   "variants": {
+    "Holofoil": {
+     "Near Mint Holofoil": {
+      "price": 3272.69,
+      "listings": null,
+      "priceString": "$3272.69",
+      "lastUpdated": "2026-12-04T12:01:22.171Z"
+     }
+    }
+   }
+  },
+  "imageCdnUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717609_in_800x800.jpg",
+  "imageCdnUrl200": "https://tcgplayer-cdn.tcgplayer.com/product/717609_in_200x200.jpg",
+  "imageCdnUrl400": "https://tcgplayer-cdn.tcgplayer.com/product/717609_in_400x400.jpg",
+  "imageCdnUrl800": "https://tcgplayer-cdn.tcgplayer.com/product/717609_in_800x800.jpg",
+  "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717609_in_200x200.jpg",
+  "needsDetailedScrape": false,
+  "dataCompleteness": "complete",
+  "lastScrapedAt": "2026-12-04T12:01:22.171Z",
+  "createdAt": "2026-09-17T12:00:28.841Z",
+  "updatedAt": "2026-12-04T12:14:15.018Z",
+  "variants": {
+   "Holofoil": {
+    "printing": "Holofoil",
+    "marketPrice": 3272.69,
+    "lowPrice": 3300,
+    "conditionUsed": "Near Mint Holofoil"
+   }
+  },
+  "printingsAvailable": [
+   "Holofoil"
+  ],
+  "externalCatalogId": "30th-B",
+  "ebay": {
+   "updatedAt": "2026-12-04T11:22:14.929Z",
+   "lastScrapedDate": "2026-12-04T11:22:14.929Z",
+   "lastEbayCheck": "2026-12-04T11:22:14.929Z",
+   "salesByGrade": {
+    "ace10": {
+     "count": 4,
+     "totalValue": 21155.13,
+     "averagePrice": 5288.7825,
+     "medianPrice": 5156.370000000001,
+     "minPrice": 4215.9,
+     "maxPrice": 6626.49,
+     "marketPrice7Day": 5513.1,
+     "marketPriceMedian7Day": 5513.1,
+     "dailyVolume7Day": 0.14285714285714285,
+     "marketTrend": "down",
+     "lastMarketUpdate": "2026-12-04T11:22:14.926Z",
+     "lastSaleDate": "2026-11-30T00:00:00.000Z",
+     "smartMarketPrice": {
+      "price": 4451.02,
+      "confidence": "medium",
+      "method": "90day_filtered_weighted",
+      "daysUsed": 90
+     },
+     "salesBySource": {
+      "ebay": 4
+     },
+     "labels": null
+    },
+    "tag10": {
+     "count": 15,
+     "totalValue": 91427.99,
+     "averagePrice": 6095.199333333334,
+     "medianPrice": 6700,
+     "minPrice": 1724.99,
+     "maxPrice": 10300,
+     "marketPrice7Day": 2887.495,
+     "marketPriceMedian7Day": 2887.495,
+     "dailyVolume7Day": 0.2857142857142857,
+     "marketTrend": "down",
+     "lastMarketUpdate": "2026-12-04T11:22:14.928Z",
+     "lastSaleDate": "2026-12-02T00:00:00.000Z",
+     "smartMarketPrice": {
+      "price": 3650,
+      "confidence": "medium",
+      "method": "30day_filtered_weighted",
+      "daysUsed": 30
+     },
+     "salesBySource": {
+      "ebay": 15
+     },
+     "labels": {
+      "gemMint": {
+       "count": 7,
+       "totalValue": 49103,
+       "averagePrice": 7014.714285714285,
+       "medianPrice": 6700,
+       "minPrice": 4203,
+       "maxPrice": 10300,
+       "marketPrice7Day": null,
+       "marketPriceMedian7Day": null,
+       "dailyVolume7Day": 0,
+       "marketTrend": "down",
+       "lastMarketUpdate": "2026-12-04T11:22:14.927Z",
+       "lastSaleDate": "2026-10-25T00:00:00.000Z",
+       "smartMarketPrice": {
+        "price": 5750,
+        "confidence": "high",
+        "method": "90day_filtered_weighted",
+        "daysUsed": 90
+       },
+       "salesBySource": {
+        "ebay": 7
+       },
+       "labels": null
+      },
+      "unlabeled": {
+       "count": 8,
+       "totalValue": 42324.99,
+       "averagePrice": 5290.62375,
+       "medianPrice": 5850,
+       "minPrice": 1724.99,
+       "maxPrice": 7500,
+       "marketPrice7Day": 2887.495,
+       "marketPriceMedian7Day": 2887.495,
+       "dailyVolume7Day": 0.2857142857142857,
+       "marketTrend": "down",
+       "lastMarketUpdate": "2026-12-04T11:22:14.928Z",
+       "lastSaleDate": "2026-12-02T00:00:00.000Z",
+       "smartMarketPrice": {
+        "price": 3650,
+        "confidence": "medium",
+        "method": "30day_filtered_weighted",
+        "daysUsed": 30
+       },
+       "salesBySource": {
+        "ebay": 8
+       },
+       "labels": null
+      }
+     }
+    },
+    "cgc10": {
+     "count": 6,
+     "totalValue": 34001,
+     "averagePrice": 5666.833333333333,
+     "medianPrice": 5600,
+     "minPrice": 4050,
+     "maxPrice": 7600,
+     "marketPrice7Day": null,
+     "marketPriceMedian7Day": null,
+     "dailyVolume7Day": 0,
+     "marketTrend": "down",
+     "lastMarketUpdate": "2026-12-04T11:22:14.928Z",
+     "lastSaleDate": "2026-11-02T00:00:00.000Z",
+     "smartMarketPrice": {
+      "price": 4320.5,
+      "confidence": "high",
+      "method": "90day_filtered_weighted",
+      "daysUsed": 90
+     },
+     "salesBySource": {
+      "ebay": 6
+     },
+     "labels": {
+      "pristine": {
+       "count": 4,
+       "totalValue": 25900,
+       "averagePrice": 6475,
+       "medianPrice": 6450,
+       "minPrice": 5400,
+       "maxPrice": 7600,
+       "marketPrice7Day": null,
+       "marketPriceMedian7Day": null,
+       "dailyVolume7Day": 0,
+       "marketTrend": "down",
+       "lastMarketUpdate": "2026-12-04T11:22:14.928Z",
+       "lastSaleDate": "2026-10-30T00:00:00.000Z",
+       "smartMarketPrice": {
+        "price": 5195,
+        "confidence": "medium",
+        "method": "90day_filtered_weighted",
+        "daysUsed": 90
+       },
+       "salesBySource": {
+        "ebay": 4
+       },
+       "labels": null
+      },
+      "gemMint": {
+       "count": 2,
+       "totalValue": 8101,
+       "averagePrice": 4050.5,
+       "medianPrice": 4050.5,
+       "minPrice": 4050,
+       "maxPrice": 4051,
+       "marketPrice7Day": null,
+       "marketPriceMedian7Day": null,
+       "dailyVolume7Day": 0,
+       "marketTrend": null,
+       "lastMarketUpdate": "2026-12-04T11:22:14.928Z",
+       "lastSaleDate": "2026-11-02T00:00:00.000Z",
+       "smartMarketPrice": {
+        "price": 4050.5,
+        "confidence": "low",
+        "method": "90day_filtered_weighted",
+        "daysUsed": 90
+       },
+       "salesBySource": {
+        "ebay": 2
+       },
+       "labels": null
+      }
+     }
+    },
+    "bgs10": {
+     "count": 2,
+     "totalValue": 14100,
+     "averagePrice": 7050,
+     "medianPrice": 7050,
+     "minPrice": 6700,
+     "maxPrice": 7400,
+     "marketPrice7Day": null,
+     "marketPriceMedian7Day": null,
+     "dailyVolume7Day": 0,
+     "marketTrend": null,
+     "lastMarketUpdate": "2026-12-04T11:22:14.928Z",
+     "lastSaleDate": "2026-11-22T00:00:00.000Z",
+     "smartMarketPrice": {
+      "price": 6700,
+      "confidence": "low",
+      "method": "90day_filtered_weighted",
+      "daysUsed": 90
+     },
+     "salesBySource": {
+      "ebay": 2
+     },
+     "labels": {
+      "pristine": {
+       "count": 2,
+       "totalValue": 14100,
+       "averagePrice": 7050,
+       "medianPrice": 7050,
+       "minPrice": 6700,
+       "maxPrice": 7400,
+       "marketPrice7Day": null,
+       "marketPriceMedian7Day": null,
+       "dailyVolume7Day": 0,
+       "marketTrend": null,
+       "lastMarketUpdate": "2026-12-04T11:22:14.928Z",
+       "lastSaleDate": "2026-11-22T00:00:00.000Z",
+       "smartMarketPrice": {
+        "price": 6700,
+        "confidence": "low",
+        "method": "90day_filtered_weighted",
+        "daysUsed": 90
+       },
+       "salesBySource": {
+        "ebay": 2
+       },
+       "labels": null
+      }
+     }
+    },
+    "psa10": {
+     "count": 10,
+     "totalValue": 72213.41,
+     "averagePrice": 7221.341,
+     "medianPrice": 6919.54,
+     "minPrice": 5000,
+     "maxPrice": 9800,
+     "marketPrice7Day": 5812.17,
+     "marketPriceMedian7Day": 5812.17,
+     "dailyVolume7Day": 0.2857142857142857,
+     "marketTrend": "down",
+     "lastMarketUpdate": "2026-12-04T11:22:14.928Z",
+     "lastSaleDate": "2026-12-03T00:00:00.000Z",
+     "smartMarketPrice": {
+      "price": 5125,
+      "confidence": "high",
+      "method": "14day_filtered_weighted",
+      "daysUsed": 14
+     },
+     "salesBySource": {
+      "ebay": 9,
+      "fanatics": 1
+     },
+     "labels": null
+    },
+    "psa9": {
+     "count": 8,
+     "totalValue": 26317.48,
+     "averagePrice": 3289.685,
+     "medianPrice": 3250,
+     "minPrice": 2810.48,
+     "maxPrice": 3750,
+     "marketPrice7Day": 3350,
+     "marketPriceMedian7Day": 3350,
+     "dailyVolume7Day": 0.14285714285714285,
+     "marketTrend": "down",
+     "lastMarketUpdate": "2026-12-04T11:22:14.929Z",
+     "lastSaleDate": "2026-11-29T00:00:00.000Z",
+     "smartMarketPrice": {
+      "price": 2980.24,
+      "confidence": "medium",
+      "method": "14day_filtered_weighted",
+      "daysUsed": 14
+     },
+     "salesBySource": {
+      "ebay": 8
+     },
+     "labels": null
+    },
+    "bgs9_5": {
+     "count": 3,
+     "totalValue": 12536.49,
+     "averagePrice": 4178.83,
+     "medianPrice": 3535,
+     "minPrice": 3501.5,
+     "maxPrice": 5499.99,
+     "marketPrice7Day": null,
+     "marketPriceMedian7Day": null,
+     "dailyVolume7Day": 0,
+     "marketTrend": "up",
+     "lastMarketUpdate": "2026-12-04T11:22:14.929Z",
+     "lastSaleDate": "2026-11-24T00:00:00.000Z",
+     "smartMarketPrice": {
+      "price": 3518.25,
+      "confidence": "medium",
+      "method": "30day_filtered_weighted",
+      "daysUsed": 30
+     },
+     "salesBySource": {
+      "ebay": 3
+     },
+     "labels": null
+    },
+    "tag9": {
+     "count": 3,
+     "totalValue": 8745,
+     "averagePrice": 2915,
+     "medianPrice": 2945,
+     "minPrice": 2450,
+     "maxPrice": 3350,
+     "marketPrice7Day": 2450,
+     "marketPriceMedian7Day": 2450,
+     "dailyVolume7Day": 0.14285714285714285,
+     "marketTrend": "stable",
+     "lastMarketUpdate": "2026-12-04T11:22:14.929Z",
+     "lastSaleDate": "2026-12-02T00:00:00.000Z",
+     "smartMarketPrice": {
+      "price": 2450,
+      "confidence": "medium",
+      "method": "14day_filtered_weighted",
+      "daysUsed": 14
+     },
+     "salesBySource": {
+      "ebay": 3
+     },
+     "labels": null
+    }
+   },
+   "smartPriceOutlierByGrade": {
+    "ace10": false,
+    "tag10": false,
+    "cgc10": false,
+    "bgs10": false,
+    "psa10": false,
+    "psa9": false,
+    "bgs9_5": false,
+    "tag9": false
+   },
+   "salesVelocity": {
+    "dailyAverage": 0.8666666666666667,
+    "weeklyAverage": 6.046511627906977,
+    "monthlyTotal": 26
+   },
+   "priceHistory": {
+    "ace10": {},
+    "tag10": {},
+    "cgc10": {},
+    "bgs10": {},
+    "psa10": {
+     "2026-12-03": {
+      "average": 5812.17,
+      "count": 2,
+      "totalValue": 11624.34,
+      "sevenDayAverage": 7221.341,
+      "sevenDayVolumeAvg": 1.4285714285714286,
+      "sevenDayValueAvg": 10316.201428571429,
+      "rollingWindow": null
+     }
+    },
+    "psa9": {},
+    "bgs9_5": {},
+    "tag9": {}
+   },
+   "totalSales": 51,
+   "totalValue": 280496.5,
+   "gradesTracked": [
+    "ace10",
+    "tag10",
+    "cgc10",
+    "bgs10",
+    "psa10",
+    "psa9",
+    "bgs9_5",
+    "tag9"
+   ],
+   "dateRangeStart": "2026-10-12T00:00:00.000Z",
+   "dateRangeEnd": "2026-12-03T00:00:00.000Z"
+  }
+ },
+ "metadata": {
+  "total": 1,
+  "count": 1,
+  "limit": 1,
+  "offset": 0,
+  "hasMore": false,
+  "language": "english",
+  "includes": {
+   "priceHistory": false,
+   "ebayData": true,
+   "cardmarketData": false
+  },
+  "historyWindow": {
+   "days": 3,
+   "from": "2026-12-02",
+   "to": "2026-12-05",
+   "maxDataPoints": 30,
+   "granularityNote": "Data points limited to 30. Use ?maxDataPoints=N for higher granularity (plan limits apply)."
+  },
+  "apiCallsConsumed": {
+   "total": 2,
+   "breakdown": {
+    "cards": 1,
+    "history": 0,
+    "ebay": 1,
+    "cardmarket": 0
+   },
+   "costPerCard": 2
+  },
+  "planRestrictions": {
+   "message": "Free plan limited to 3 days of historical data. Upgrade to API plan for full history access.",
+   "limitedTo": "3 days",
+   "maxDataPoints": 30
+  }
+ }
+}
