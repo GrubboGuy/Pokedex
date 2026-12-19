@@ -1,0 +1,159 @@
+{
+ "id": "019bff7b-60a8-766b-9d0c-7c81e51b4440",
+ "name": "Gastly",
+ "cardNumber": "109/165",
+ "set": {
+  "slug": "expedition",
+  "name": "Expedition"
+ },
+ "variant": "Reverse_Holofoil",
+ "rarity": "Common",
+ "productType": "single",
+ "productFamily": "card",
+ "image": "https://cdn.poketrace.com/cards/995b6f56a5e0893a.webp",
+ "game": "pokemon",
+ "market": "US",
+ "currency": "USD",
+ "refs": {
+  "tcgplayerId": "85649",
+  "cardmarketId": null
+ },
+ "marketplaceUrls": {
+  "tcgplayer": "https://www.tcgplayer.com/product/85649",
+  "cardmarket": null,
+  "ebay": "https://www.ebay.com/sch/i.html?_nkw=Gastly+Expedition+109%2F165+Reverse_Holofoil&_sacat=0&_from=R40"
+ },
+ "prices": {
+  "ebay": {
+   "DAMAGED": {
+    "avg": 33.74,
+    "low": 33.74,
+    "high": 33.74,
+    "lastUpdated": "2026-10-09T00:00:00.000Z",
+    "avg1d": null,
+    "avg7d": null,
+    "avg30d": null,
+    "median3d": 33.74,
+    "median7d": 33.74,
+    "median30d": 33.74,
+    "saleCount": 2,
+    "approxSaleCount": true
+   },
+   "LIGHTLY_PLAYED": {
+    "avg": 47.09,
+    "low": 47.09,
+    "high": 47.09,
+    "lastUpdated": "2026-11-23T00:00:00.000Z",
+    "avg1d": null,
+    "avg7d": null,
+    "avg30d": null,
+    "median3d": 47.09,
+    "median7d": 47.09,
+    "median30d": 47.09,
+    "saleCount": 17,
+    "approxSaleCount": true
+   },
+   "MODERATELY_PLAYED": {
+    "avg": 89.99,
+    "low": 89.99,
+    "high": 89.99,
+    "lastUpdated": "2026-10-24T00:00:00.000Z",
+    "avg1d": null,
+    "avg7d": null,
+    "avg30d": null,
+    "median3d": 89.99,
+    "median7d": 89.99,
+    "median30d": 89.99,
+    "saleCount": 6,
+    "approxSaleCount": true
+   },
+   "NEAR_MINT": {
+    "avg": 80.99,
+    "low": 80.99,
+    "high": 80.99,
+    "lastUpdated": "2026-10-17T00:00:00.000Z",
+    "avg1d": 109.99,
+    "avg7d": 95.49,
+    "avg30d": 95.49,
+    "median3d": 80.99,
+    "median7d": 80.99,
+    "median30d": 95.49,
+    "saleCount": 29,
+    "approxSaleCount": true
+   }
+  },
+  "tcgplayer": {
+   "DAMAGED": {
+    "avg": 35,
+    "low": null,
+    "high": null,
+    "lastUpdated": "2026-10-17T00:00:00.000Z",
+    "avg1d": 35,
+    "avg7d": 35,
+    "avg30d": 35,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 9,
+    "approxSaleCount": false
+   },
+   "HEAVILY_PLAYED": {
+    "avg": 32.48,
+    "low": 32.48,
+    "high": 32.48,
+    "lastUpdated": "2026-12-19T00:00:00.000Z",
+    "avg1d": 32.48,
+    "avg7d": 32.48,
+    "avg30d": 32.89516,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 12,
+    "approxSaleCount": false
+   },
+   "LIGHTLY_PLAYED": {
+    "avg": 152.5,
+    "low": 152.5,
+    "high": 152.5,
+    "lastUpdated": "2026-12-19T00:00:00.000Z",
+    "avg1d": 152.5,
+    "avg7d": 152.5,
+    "avg30d": 139.51613,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 16,
+    "approxSaleCount": false
+   },
+   "MODERATELY_PLAYED": {
+    "avg": 57.17,
+    "low": 57.17,
+    "high": 57.17,
+    "lastUpdated": "2026-12-19T00:00:00.000Z",
+    "avg1d": 57.17,
+    "avg7d": 60.215714,
+    "avg30d": 61.31258,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 21,
+    "approxSaleCount": false
+   },
+   "NEAR_MINT": {
+    "avg": 61.99,
+    "low": 61.99,
+    "high": 61.99,
+    "lastUpdated": "2026-10-23T00:00:00.000Z",
+    "avg1d": 61.99,
+    "avg7d": 61.99,
+    "avg30d": 61.99,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 75,
+    "approxSaleCount": false
+   }
+  }
+ },
+ "lastUpdated": "2026-12-19T18:45:26.736Z"
+}
