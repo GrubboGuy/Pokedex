@@ -1,0 +1,1237 @@
+{
+ "search": {
+  "href": "https://api.ebay.com/buy/browse/v1/item_summary/search?q=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&limit=50&category_ids=183454&filter=buyingOptions%3A%7BFIXED_PRICE%7D%2CitemLocationCountry%3AUS%2Cprice%3A%5B25.84..%5D%2CpriceCurrency%3AUSD%2CconditionIds%3A%7B4000%7D&sort=price&offset=0",
+  "total": 150,
+  "next": "https://api.ebay.com/buy/browse/v1/item_summary/search?q=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&limit=50&category_ids=183454&filter=buyingOptions%3A%7BFIXED_PRICE%7D%2CitemLocationCountry%3AUS%2Cprice%3A%5B25.84..%5D%2CpriceCurrency%3AUSD%2CconditionIds%3A%7B4000%7D&sort=price&offset=50",
+  "limit": 50,
+  "offset": 0,
+  "itemSummaries": [
+   {
+    "itemId": "v1|287719916833|0",
+    "title": "Glaceon VSTAR GG40/GG70 Crown Zenith Galarian Gallery Holo Ultra Rare EN",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/2bkAAeSwvZVq86Qr/s-l225.jpg"
+    },
+    "price": {
+     "value": "35.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C287719916833%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/2bkAAeSwvZVq86Qr/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "6.27",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "470"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/287719916833?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item42fd718521:g:2bkAAeSwvZVq86Qr",
+    "itemLocation": {
+     "postalCode": "570**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/flEAAeSwNDZq86Qk/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "287719916833",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-11-10T23:14:26.000Z",
+    "itemCreationDate": "2026-11-10T23:14:26.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|389758537917|0",
+    "title": "Glaceon VSTAR GG40/GG70 Crown Zenith: Galarian Gallery Holo",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/BlEAAeSwGjxpuHqT/s-l225.jpg"
+    },
+    "price": {
+     "value": "40.99",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C389758537917%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/BlEAAeSwGjxpuHqT/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "6.59",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "490"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/389758537917?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item5abf6b50bd:g:BlEAAeSwGjxpuHqT",
+    "itemLocation": {
+     "postalCode": "357**",
+     "country": "US"
+    },
+    "adultOnly": false,
+    "legacyItemId": "389758537917",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-03-16T21:51:47.000Z",
+    "itemCreationDate": "2026-03-16T21:51:47.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|318606620314|0",
+    "title": "Glaceon VSTAR GG40/GG70 SWSH: Crown Zenith: Galarian Gallery Holo",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/R64AAeSwErFqXTTL/s-l225.jpg"
+    },
+    "price": {
+     "value": "50.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C318606620314%7C0",
+    "marketingPrice": {
+     "originalPrice": {
+      "value": "54.99",
+      "currency": "USD"
+     },
+     "discountPercentage": "9",
+     "discountAmount": {
+      "value": "4.99",
+      "currency": "USD"
+     }
+    },
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/R64AAeSwErFqXTTL/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "0.00",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "450"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/318606620314?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item4a2e6f369a:g:R64AAeSwErFqXTTL",
+    "itemLocation": {
+     "postalCode": "680**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/hcoAAeSw1stqXTTf/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/KAIAAeSwo9lqXTTp/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "318606620314",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-07-19T20:40:53.000Z",
+    "itemCreationDate": "2026-07-19T20:40:53.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|237246361281|0",
+    "title": "Glaceon VSTAR GG40/GG70 SWSH: Crown Zenith: Galarian Gallery Holo",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/NEwAAeSwI8ZrHtl-/s-l225.jpg"
+    },
+    "price": {
+     "value": "53.06",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C237246361281%7C0",
+    "marketingPrice": {
+     "originalPrice": {
+      "value": "54.99",
+      "currency": "USD"
+     },
+     "discountPercentage": "4",
+     "discountAmount": {
+      "value": "1.93",
+      "currency": "USD"
+     }
+    },
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/NEwAAeSwI8ZrHtl-/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "1.36",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "685"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/237246361281?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item373cfc2ec1:g:NEwAAeSwI8ZrHtl-",
+    "itemLocation": {
+     "postalCode": "283**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/MaAAAeSwI8ZrHtj6/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/4QkAAeSwUCJrHtix/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/OmcAAeSw0r1rHtjE/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/zIAAAeSwoB5rHtjJ/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "237246361281",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-13T17:44:41.000Z",
+    "itemCreationDate": "2026-12-13T17:44:41.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|117554831603|0",
+    "title": "Pokemon Glaceon VSTAR GG40/GG70 Crown Zenith Galarian Gallery NM FREE SHIPPING",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/qikAAeSwWXprENi3/s-l225.jpg"
+    },
+    "price": {
+     "value": "60.99",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C117554831603%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/qikAAeSwWXprENi3/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "0.00",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "270"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/117554831603?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item1b5ed060f3:g:qikAAeSwWXprENi3",
+    "itemLocation": {
+     "postalCode": "477**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/WEkAAeSwrxxrENjY/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/YKIAAeSwQ9ZrENj3/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/lWMAAeSwCfVrENkH/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/rZ4AAeSwWXprENlO/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/nLgAAeSwh2prENk1/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/nQUAAeSwiU9rENiX/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/hygAAeSwQ9ZrEN6g/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/t-0AAeSwCz9rEN6F/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/hcAAAeSwC4FrEN7R/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/hy4AAeSwUclrEOAR/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "117554831603",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-03T02:57:49.000Z",
+    "itemCreationDate": "2026-12-03T02:57:49.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|820378032400|0",
+    "title": "Glaceon VSTAR GG40/GG70 Crown Zenith Galarian Gallery Full Art Holo English",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/7xMAAeSwyMNrAKld/s-l225.jpg"
+    },
+    "price": {
+     "value": "55.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C820378032400%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/7xMAAeSwyMNrAKld/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "6.19",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "960"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/820378032400?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=itembf02575910:g:7xMAAeSwyMNrAKld",
+    "itemLocation": {
+     "postalCode": "786**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/6EMAAeSwz7JrAKlO/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/ErsAAeSwXuVrAKlP/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/QHkAAeSwD0JrAKlP/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "820378032400",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-11-20T20:11:46.000Z",
+    "itemCreationDate": "2026-11-20T20:11:46.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|206782851370|0",
+    "title": "The Pok\u00e9mon Company Glaceon VSTAR GG40/GG70 Crown Zenith GG UR Holo Eng 2023",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/AXcAAeSw5VZrKREG/s-l225.jpg"
+    },
+    "price": {
+     "value": "54.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C206782851370%7C0",
+    "marketingPrice": {
+     "originalPrice": {
+      "value": "54.99",
+      "currency": "USD"
+     },
+     "discountPercentage": "2",
+     "discountAmount": {
+      "value": "0.99",
+      "currency": "USD"
+     }
+    },
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/AXcAAeSw5VZrKREG/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "7.21",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "1855"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/206782851370?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item302537e92a:g:AXcAAeSw5VZrKREG",
+    "itemLocation": {
+     "postalCode": "954**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/51AAAeSwlDdrKRED/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/wdIAAeSwxdlrKRED/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/37YAAeSw7IprKRED/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/1WoAAeSwAqZrKREE/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/vgEAAeSwxzRrKREE/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/tYcAAeSwFYRrKREE/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/vZ4AAeSwLcJrKREE/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/0zcAAeSwHLBrKREE/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/AEsAAeSw5JFrKREE/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "206782851370",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-21T11:44:38.000Z",
+    "itemCreationDate": "2026-12-21T11:44:38.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|801000330432|0",
+    "title": "Glaceon VSTAR GG40/GG70 SWSH: Crown Zenith: Galarian Gallery Holo",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/DV0AAeSw8nNrEj~W/s-l225.jpg"
+    },
+    "price": {
+     "value": "55.25",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C801000330432%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/DV0AAeSw8nNrEj~W/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "6.27",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-31T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-07T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "525"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/801000330432?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=itemba7f5714c0:g:DV0AAeSw8nNrEj~W",
+    "itemLocation": {
+     "postalCode": "727**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/ob4AAeSw4YRrEkAX/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "801000330432",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-04T04:23:56.000Z",
+    "itemCreationDate": "2026-12-04T04:23:56.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|147735505497|0",
+    "title": "Glaceon VSTAR GG40/GG70 Crown Zenith Galarian Gallery Full Art NM",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/6KgAAeSwV8lrJeDg/s-l225.jpg"
+    },
+    "price": {
+     "value": "55.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C147735505497%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/6KgAAeSwV8lrJeDg/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "6.59",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-31T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-07T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "545"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/147735505497?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item2265b8ea59:g:6KgAAeSwV8lrJeDg",
+    "itemLocation": {
+     "postalCode": "245**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/6N0AAeSwvc5rJeDi/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/~skAAeSwV8ZrJeDl/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/--sAAeSw-nRrJeDk/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/6tUAAeSwnSJrJeDl/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/5O0AAeSw9YVrJeDf/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/420AAeSwx3JrJeDg/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/58AAAeSwLiNrJeDg/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/6IIAAeSwfiBrJeDl/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/~pAAAeSw5thrJeDl/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "147735505497",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-19T01:45:15.000Z",
+    "itemCreationDate": "2026-12-19T01:45:15.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|801084036885|0",
+    "title": "Glaceon VSTAR GG40/GG70 Crown Zenith Galarian Gallery Full Art Holo EN",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/GgcAAeSwx3hrLzKM/s-l225.jpg"
+    },
+    "price": {
+     "value": "54.99",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C801084036885%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/GgcAAeSwx3hrLzKM/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "6.70",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "705"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "AUCTION"
+    ],
+    "bidCount": 0,
+    "currentBidPrice": {
+     "value": "38.50",
+     "currency": "USD"
+    },
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/801084036885?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=itemba84545715:g:GgcAAeSwx3hrLzKM",
+    "itemLocation": {
+     "postalCode": "070**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/tesAAeSwjtRrLzKJ/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "801084036885",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-26T03:21:20.000Z",
+    "itemCreationDate": "2026-12-26T03:21:20.000Z",
+    "itemEndDate": "2027-01-02T03:21:20.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|377442457330|0",
+    "title": "Glaceon VSTAR GG40/GG70 SWSH: Crown Zenith: Galarian Gallery Holo - NM",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/8yoAAeSwNhhqi1gF/s-l225.jpg"
+    },
+    "price": {
+     "value": "55.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C377442457330%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/8yoAAeSwNhhqi1gF/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "7.01",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "1455"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "22058544574",
+    "itemWebUrl": "https://www.ebay.com/itm/377442457330?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item57e152d6f2:g:8yoAAeSwNhhqi1gF",
+    "itemLocation": {
+     "postalCode": "837**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/4B0AAeSwLcVqi1gF/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "377442457330",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-08-23T20:29:06.000Z",
+    "itemCreationDate": "2026-08-23T20:29:06.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|307348629536|0",
+    "title": "Glaceon VSTAR GG40/GG70 Crown Zenith Galarian Gallery Secret Rare Pokemon Card",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/gvwAAeSw4Q1rKvqv/s-l225.jpg"
+    },
+    "price": {
+     "value": "55.99",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C307348629536%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/gvwAAeSw4Q1rKvqv/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "6.59",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2026-12-31T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-07T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "90"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "itemWebUrl": "https://www.ebay.com/itm/307348629536?_skw=Glaceon+VSTAR+GG40+Crown+Zenith%3A+Galarian+Gallery&hash=item478f67e820:g:gvwAAeSw4Q1rKvqv",
+    "itemLocation": {
+     "postalCode": "532**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/WcEAAeSwFwtrKvqv/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "307348629536",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-22T22:34:59.000Z",
+    "itemCreationDate": "2026-12-22T22:34:59.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   }
+  ],
+  "_query": "Glaceon VSTAR GG40 Crown Zenith: Galarian Gallery"
+ },
+ "item": {
+  "itemId": "v1|318606620314|0",
+  "title": "Glaceon VSTAR GG40/GG70 SWSH: Crown Zenith: Galarian Gallery Holo",
+  "price": {
+   "value": "50.00",
+   "currency": "USD"
+  },
+  "condition": "Ungraded",
+  "conditionId": "4000",
+  "conditionDescriptors": [
+   {
+    "name": "Card Condition",
+    "values": [
+     {
+      "content": "Lightly played (Excellent)",
+      "additionalInfo": [
+       "Moderate surface scuffing",
+       "Fuzzy corners",
+       "Moderate edge chipping"
+      ]
+     }
+    ]
+   }
+  ],
+  "localizedAspects": [
+   {
+    "type": "STRING",
+    "name": "Convention/Event",
+    "value": "Pok\u00e9mon League"
+   },
+   {
+    "type": "STRING",
+    "name": "Card Size",
+    "value": "Standard"
+   },
+   {
+    "type": "STRING",
+    "name": "Attribute/MTG:Color",
+    "value": "Water"
+   },
+   {
+    "type": "STRING",
+    "name": "Autographed",
+    "value": "No"
+   },
+   {
+    "type": "STRING",
+    "name": "Speciality",
+    "value": "vstar"
+   },
+   {
+    "type": "STRING",
+    "name": "Character",
+    "value": "Glaceon"
+   },
+   {
+    "type": "STRING",
+    "name": "Signed By",
+    "value": "Ryo Ueda"
+   },
+   {
+    "type": "STRING",
+    "name": "Autograph Format",
+    "value": "Hard Signed"
+   },
+   {
+    "type": "STRING",
+    "name": "Creature/Monster Type",
+    "value": "Beast"
+   },
+   {
+    "type": "STRING",
+    "name": "Material",
+    "value": "Card Stock"
+   },
+   {
+    "type": "STRING",
+    "name": "Year Manufactured",
+    "value": "2023"
+   },
+   {
+    "type": "STRING",
+    "name": "Age Level",
+    "value": "6+"
+   },
+   {
+    "type": "STRING",
+    "name": "Vintage",
+    "value": "No"
+   },
+   {
+    "type": "STRING",
+    "name": "Customized",
+    "value": "No"
+   },
+   {
+    "type": "STRING",
+    "name": "Autograph Authentication",
+    "value": "Professional Sports Authenticator (PSA)"
+   },
+   {
+    "type": "STRING",
+    "name": "Features",
+    "value": "Full Art"
+   },
+   {
+    "type": "STRING",
+    "name": "Professional Grader",
+    "value": "Professional Sports Authenticator (PSA)"
+   },
+   {
+    "type": "STRING",
+    "name": "Country of Origin",
+    "value": "United States"
+   },
+   {
+    "type": "STRING",
+    "name": "Rarity",
+    "value": "Ultra Rare"
+   },
+   {
+    "type": "STRING",
+    "name": "Game",
+    "value": "Pok\u00e9mon TCG"
+   },
+   {
+    "type": "STRING",
+    "name": "Set",
+    "value": "SWSH: Crown Zenith: Galarian Gallery"
+   },
+   {
+    "type": "STRING",
+    "name": "Language",
+    "value": "English"
+   },
+   {
+    "type": "STRING",
+    "name": "Illustrator",
+    "value": "Gemi"
+   },
+   {
+    "type": "STRING",
+    "name": "Card Name",
+    "value": "Glaceon VSTAR"
+   },
+   {
+    "type": "STRING",
+    "name": "HP",
+    "value": "260"
+   },
+   {
+    "type": "STRING",
+    "name": "Manufacturer",
+    "value": "The Pok\u00e9mon Company"
+   },
+   {
+    "type": "STRING",
+    "name": "Stage",
+    "value": "Vstar"
+   },
+   {
+    "type": "STRING",
+    "name": "Card Type",
+    "value": "Pok\u00e9mon"
+   },
+   {
+    "type": "STRING",
+    "name": "Card Number",
+    "value": "GG40/GG70"
+   },
+   {
+    "type": "STRING",
+    "name": "Finish",
+    "value": "Holo"
+   }
+  ],
+  "shippingOptions": [
+   {
+    "shippingServiceCode": "USPS Ground Advantage",
+    "trademarkSymbol": "\u00ae",
+    "shippingCarrierCode": "USPS",
+    "type": "Standard Shipping",
+    "shippingCost": {
+     "value": "0.00",
+     "currency": "USD"
+    },
+    "quantityUsedForEstimate": 1,
+    "minEstimatedDeliveryDate": "2026-12-30T10:00:00.000Z",
+    "maxEstimatedDeliveryDate": "2027-01-05T10:00:00.000Z",
+    "shipToLocationUsedForEstimate": {
+     "postalCode": "60601",
+     "country": "US"
+    },
+    "additionalShippingCostPerUnit": {
+     "value": "0.00",
+     "currency": "USD"
+    },
+    "shippingCostType": "FIXED"
+   }
+  ],
+  "itemWebUrl": "https://www.ebay.com/itm/318606620314",
+  "categoryPath": "Toys & Hobbies|Collectible Card Games|CCG Individual Cards",
+  "estimatedAvailabilities": [
+   {
+    "deliveryOptions": [
+     "SHIP_TO_HOME",
+     "SELLER_ARRANGED_LOCAL_PICKUP"
+    ],
+    "estimatedAvailabilityStatus": "IN_STOCK",
+    "estimatedAvailableQuantity": 1,
+    "estimatedSoldQuantity": 0,
+    "estimatedRemainingQuantity": 1
+   }
+  ]
+ }
+}

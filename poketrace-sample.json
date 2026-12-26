@@ -1,0 +1,61 @@
+{
+ "id": "019bff9a-8589-74fb-baeb-2a98925aeaa5",
+ "name": "Chilling Reign Booster Box",
+ "cardNumber": null,
+ "set": {
+  "slug": "swsh06-chilling-reign",
+  "name": "SWSH06: Chilling Reign"
+ },
+ "variant": "Normal",
+ "rarity": null,
+ "productType": "sealed",
+ "productFamily": "booster_box",
+ "image": "https://cdn.poketrace.com/cards/173f29809e4b66fa.webp",
+ "game": "pokemon",
+ "market": "US",
+ "currency": "USD",
+ "refs": {
+  "tcgplayerId": "236258",
+  "cardmarketId": null
+ },
+ "marketplaceUrls": {
+  "tcgplayer": "https://www.tcgplayer.com/product/236258",
+  "cardmarket": null,
+  "ebay": "https://www.ebay.com/sch/i.html?_nkw=Chilling+Reign+Booster+Box+SWSH06%3A+Chilling+Reign+Normal&_sacat=0&_from=R40"
+ },
+ "prices": {
+  "ebay": {
+   "UNOPENED": {
+    "avg": 461.46,
+    "low": 427.92,
+    "high": 495,
+    "lastUpdated": "2026-12-25T00:00:00.000Z",
+    "avg1d": 459.99,
+    "avg7d": 442.2757,
+    "avg30d": 434.7054,
+    "median3d": 454.995,
+    "median7d": 429.495,
+    "median30d": 425,
+    "saleCount": 201,
+    "approxSaleCount": true
+   }
+  },
+  "tcgplayer": {
+   "UNOPENED": {
+    "avg": 475.57,
+    "low": 436,
+    "high": 436,
+    "lastUpdated": "2026-12-25T00:00:00.000Z",
+    "avg1d": 475.97,
+    "avg7d": 474.75858,
+    "avg30d": 468.03806,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 935,
+    "approxSaleCount": false
+   }
+  }
+ },
+ "lastUpdated": "2026-12-25T23:56:33.226Z"
+}
