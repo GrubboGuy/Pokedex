@@ -1,0 +1,1096 @@
+{
+ "search": {
+  "href": "https://api.ebay.com/buy/browse/v1/item_summary/search?q=Lugia+149+30th+Celebration+Classic+Collection&limit=50&category_ids=183454&filter=buyingOptions%3A%7BFIXED_PRICE%7D%2CitemLocationCountry%3AUS%2Cprice%3A%5B45.15..%5D%2CpriceCurrency%3AUSD%2CconditionIds%3A%7B4000%7D&sort=price&offset=0",
+  "total": 222,
+  "next": "https://api.ebay.com/buy/browse/v1/item_summary/search?q=Lugia+149+30th+Celebration+Classic+Collection&limit=50&category_ids=183454&filter=buyingOptions%3A%7BFIXED_PRICE%7D%2CitemLocationCountry%3AUS%2Cprice%3A%5B45.15..%5D%2CpriceCurrency%3AUSD%2CconditionIds%3A%7B4000%7D&sort=price&offset=50",
+  "limit": 50,
+  "offset": 0,
+  "itemSummaries": [
+   {
+    "itemId": "v1|407444177745|0",
+    "title": "Lugia Holo Classic Collection ME: 30th Celebration Classic Collection 149/147 NM",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/P5wAAeSwg-drJqaW/s-l225.jpg"
+    },
+    "price": {
+     "value": "124.99",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C407444177745%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/P5wAAeSwg-drJqaW/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "6.00",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "170"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/407444177745?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=item5edd90c351:g:P5wAAeSwg-drJqaW",
+    "itemLocation": {
+     "postalCode": "549**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/S~kAAeSwoj5rJqaX/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "407444177745",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-19T15:45:24.000Z",
+    "itemCreationDate": "2026-12-19T15:45:24.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|820458419277|0",
+    "title": "Crystal Lugia 149/147 Pokemon 30th Celebration Classic Collection Reprint Holo N",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/NEUAAeSwSiZrGYaD/s-l225.jpg"
+    },
+    "price": {
+     "value": "125.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C820458419277%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/NEUAAeSwSiZrGYaD/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "6.11",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "320"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/820458419277?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=itembf0721f44d:g:NEUAAeSwSiZrGYaD",
+    "itemLocation": {
+     "postalCode": "431**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/wf4AAeSwBtNrGYZw/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "820458419277",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-09T17:05:42.000Z",
+    "itemCreationDate": "2026-12-11T05:05:42.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|860243292123|0",
+    "title": "Pokemon TCG Lugia 149/147  30th Celebration Classic Collection Holo Eng",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/LvQAAeSwLQRrJLnr/s-l225.jpg"
+    },
+    "price": {
+     "value": "135.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C860243292123%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/LvQAAeSwLQRrJLnr/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "0.00",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "700"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/860243292123?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=itemc84a7eefdb:g:LvQAAeSwLQRrJLnr",
+    "itemLocation": {
+     "postalCode": "731**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/fdMAAeSwV1drJLnr/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/RLkAAeSwza5rJLnr/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/PowAAeSw6w5rJLnr/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/exwAAeSw5GlrJLns/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/ZaMAAeSwqRlrJLns/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/sj4AAeSwoU1rJLns/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/~0IAAeSw7AprJLns/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "860243292123",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-18T04:45:16.000Z",
+    "itemCreationDate": "2026-12-18T04:45:16.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|407470575098|0",
+    "title": "Lugia 149/147 Me: 30th Celebration EX-01 Booster Classic Collection Holo Pokemon",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/5hUAAeSwljdrN8XJ/s-l225.jpg"
+    },
+    "price": {
+     "value": "135.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C407470575098%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/5hUAAeSwljdrN8XJ/s-l1200.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "0.00",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "1740"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/407470575098?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=item5edf238dfa:g:5hUAAeSwljdrN8XJ",
+    "itemLocation": {
+     "postalCode": "906**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/v14AAeSwv7JrN8Xd/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "407470575098",
+    "availableCoupons": false,
+    "itemOriginDate": "2027-01-01T15:28:04.000Z",
+    "itemCreationDate": "2027-01-01T15:28:04.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|128223068094|0",
+    "title": "Pokemon 30th Celebration Lugia 149/147 Classic Collection Crystal Holo Card NM",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/lhcAAeSwOlhrC8WP/s-l225.jpg"
+    },
+    "price": {
+     "value": "136.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C128223068094%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/lhcAAeSwOlhrC8WP/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "0.00",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "735"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/128223068094?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=item1ddab0bfbe:g:lhcAAeSwOlhrC8WP",
+    "itemLocation": {
+     "postalCode": "118**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/~6AAAeSwlyZrC8V-/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/mUwAAeSww0JrC8V-/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/o88AAeSw~b9rC8V-/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/Ws8AAeSwE6xrC8V~/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "128223068094",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-11-29T06:29:06.000Z",
+    "itemCreationDate": "2026-11-29T06:29:06.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|900210724108|0",
+    "title": "Lugia #149/147 30th Celebration: Classic Collection holofoil NM",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/3fkAAeSwJD5rNW5Q/s-l225.jpg"
+    },
+    "price": {
+     "value": "136.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C900210724108%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/3fkAAeSwJD5rNW5Q/s-l1200.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "0.00",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-05T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-08T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "395"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/900210724108?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=itemd198bd8d0c:g:3fkAAeSwJD5rNW5Q",
+    "itemLocation": {
+     "postalCode": "371**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/ABkAAeSwdfFrNW5Q/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "900210724108",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-30T20:49:18.000Z",
+    "itemCreationDate": "2026-12-30T20:49:18.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|366912151633|0",
+    "title": "Pokemon Lugia 149/147 30th Celebrations: Classic Collection",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/o6AAAeSw4oJrNaG5/s-l225.jpg"
+    },
+    "price": {
+     "value": "130.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C366912151633%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/o6AAAeSw4oJrNaG5/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "6.19",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "635"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/366912151633?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=item556dab2051:g:o6AAAeSw4oJrNaG5",
+    "itemLocation": {
+     "postalCode": "238**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/hp0AAeSw5OprNaG5/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/Rb0AAeSwQqJrNaG6/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/OgsAAeSwR0drNaG6/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/fFAAAeSwUK5rNaG7/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/-psAAeSwbstrNaG7/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/kccAAeSw7zxrNaG8/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/Wz4AAeSwWH5rNaG8/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/WqcAAeSwRR1rNaG-/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/VQkAAeSwzClrNaG-/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "366912151633",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-30T03:47:20.000Z",
+    "itemCreationDate": "2026-12-30T03:47:20.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|336952926531|0",
+    "title": "Lugia 149/147 Me: 30th Celebration Classic Collection Holo",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/Lf4AAeSww9drGMvf/s-l225.jpg"
+    },
+    "price": {
+     "value": "130.00",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C336952926531%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/Lf4AAeSww9drGMvf/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "6.70",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-09T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "790"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/336952926531?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=item4e73f5a143:g:Lf4AAeSww9drGMvf",
+    "itemLocation": {
+     "postalCode": "750**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/tSQAAeSwKeBrGMvf/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "336952926531",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-21T04:53:19.000Z",
+    "itemCreationDate": "2026-12-21T04:53:19.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|336953181768|0",
+    "title": "Lugia 149/147 Classic Collection 30th Celebration Classic Collection Near Mint",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/7RkAAeSwn85rKOCs/s-l225.jpg"
+    },
+    "price": {
+     "value": "139.99",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C336953181768%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/7RkAAeSwn85rKOCs/s-l1200.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "0.00",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "1795"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/336953181768?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=item4e73f98648:g:7RkAAeSwn85rKOCs",
+    "itemLocation": {
+     "postalCode": "952**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/6bMAAeSwZgdrKOCs/s-l225.jpg"
+     },
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/9uYAAeSwCrNrKOCs/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "336953181768",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-21T08:17:46.000Z",
+    "itemCreationDate": "2026-12-21T08:17:46.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|227671183663|0",
+    "title": "Pokemon 30th Celebration Classic Collection 149/147 Crystal Lugia Holo Stamp NM",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/U1oAAeSwuLFrKJmV/s-l225.jpg"
+    },
+    "price": {
+     "value": "129.99",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C227671183663%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/U1oAAeSwuLFrKJmV/s-l1600.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "10.70",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "925"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE",
+     "BEST_OFFER"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/227671183663?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=item350242912f:g:U1oAAeSwuLFrKJmV",
+    "itemLocation": {
+     "postalCode": "773**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/j7QAAeSwLyNrKJmW/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "227671183663",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-21T03:16:53.000Z",
+    "itemCreationDate": "2026-12-21T03:16:53.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|880237641968|0",
+    "title": "Lugia 149/147 Pok\u00e9mon 30th Celebration Crystal Type Gold Border Holo English",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/iUcAAeSwQTprLaEQ/s-l225.jpg"
+    },
+    "price": {
+     "value": "134.99",
+     "currency": "USD"
+    },
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C880237641968%7C0",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/iUcAAeSwQTprLaEQ/s-l1200.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "CALCULATED",
+      "shippingCost": {
+       "value": "6.01",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-11T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "85"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/880237641968?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=itemccf24080f0:g:iUcAAeSwQTprLaEQ",
+    "itemLocation": {
+     "postalCode": "532**",
+     "country": "US"
+    },
+    "additionalImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/py4AAeSwKLRrLaqN/s-l225.jpg"
+     }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "880237641968",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-12-26T14:27:20.000Z",
+    "itemCreationDate": "2026-12-26T14:27:20.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   },
+   {
+    "itemId": "v1|168963217625|468162730206",
+    "title": "Pokemon 30th Celebration 30C ex IR SIR Futuristic Classic Collection Singles NM",
+    "itemGroupHref": "https://api.ebay.com/buy/browse/v1/item/get_items_by_item_group?item_group_id=168963217625",
+    "leafCategoryIds": [
+     "183454"
+    ],
+    "categories": [
+     {
+      "categoryId": "183454",
+      "categoryName": "CCG Individual Cards"
+     },
+     {
+      "categoryId": "220",
+      "categoryName": "Toys & Hobbies"
+     },
+     {
+      "categoryId": "2536",
+      "categoryName": "Collectible Card Games"
+     }
+    ],
+    "image": {
+     "imageUrl": "https://i.ebayimg.com/images/g/kI0AAeSwS81rLw5C/s-l225.jpg"
+    },
+    "price": {
+     "value": "139.99",
+     "currency": "USD"
+    },
+    "itemGroupType": "SELLER_DEFINED_VARIATIONS",
+    "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C168963217625%7C468162730206",
+    "condition": "Ungraded",
+    "conditionId": "4000",
+    "thumbnailImages": [
+     {
+      "imageUrl": "https://i.ebayimg.com/images/g/kI0AAeSwS81rLw5C/s-l1200.jpg"
+     }
+    ],
+    "shippingOptions": [
+     {
+      "shippingCostType": "FIXED",
+      "shippingCost": {
+       "value": "1.50",
+       "currency": "USD"
+      },
+      "minEstimatedDeliveryDate": "2027-01-06T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2027-01-12T08:00:00.000Z"
+     }
+    ],
+    "distanceFromPickupLocation": {
+     "unitOfMeasure": "mi",
+     "value": "1770"
+    },
+    "buyingOptions": [
+     "FIXED_PRICE"
+    ],
+    "epid": "9100724204",
+    "itemWebUrl": "https://www.ebay.com/itm/168963217625?_skw=Lugia+149+30th+Celebration+Classic+Collection&hash=item2756fe18d9:g:kI0AAeSwS81rLw5C",
+    "itemLocation": {
+     "postalCode": "956**",
+     "country": "US"
+    },
+    "adultOnly": false,
+    "legacyItemId": "168963217625",
+    "availableCoupons": false,
+    "itemOriginDate": "2027-01-02T00:15:47.000Z",
+    "itemCreationDate": "2027-01-02T00:15:47.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+   }
+  ],
+  "_query": "Lugia 149 30th Celebration Classic Collection"
+ },
+ "item": {
+  "itemId": "v1|407444177745|0",
+  "title": "Lugia Holo Classic Collection ME: 30th Celebration Classic Collection 149/147 NM",
+  "price": {
+   "value": "124.99",
+   "currency": "USD"
+  },
+  "condition": "Ungraded",
+  "conditionId": "4000",
+  "conditionDescriptors": [
+   {
+    "name": "Card Condition",
+    "values": [
+     {
+      "content": "Near mint or better",
+      "additionalInfo": [
+       "Minor corner and edge wear"
+      ]
+     }
+    ]
+   }
+  ],
+  "localizedAspects": [
+   {
+    "type": "STRING",
+    "name": "Game",
+    "value": "Pok\u00e9mon TCG"
+   },
+   {
+    "type": "STRING",
+    "name": "Card Name",
+    "value": "Lugia"
+   },
+   {
+    "type": "STRING",
+    "name": "Card Number",
+    "value": "149/147"
+   },
+   {
+    "type": "STRING",
+    "name": "Set",
+    "value": "ME: 30th Celebration Classic Collection"
+   },
+   {
+    "type": "STRING",
+    "name": "Finish",
+    "value": "Holofoil"
+   },
+   {
+    "type": "STRING",
+    "name": "Manufacturer",
+    "value": "The Pokemon Company"
+   },
+   {
+    "type": "STRING",
+    "name": "Language",
+    "value": "English"
+   },
+   {
+    "type": "STRING",
+    "name": "Age Level",
+    "value": "4+"
+   },
+   {
+    "type": "STRING",
+    "name": "Card Size",
+    "value": "Standard"
+   },
+   {
+    "type": "STRING",
+    "name": "Material",
+    "value": "Card Stock"
+   },
+   {
+    "type": "STRING",
+    "name": "Features",
+    "value": "Holofoil"
+   },
+   {
+    "type": "STRING",
+    "name": "Country of Origin",
+    "value": "United States"
+   },
+   {
+    "type": "STRING",
+    "name": "Country/Region of Manufacture",
+    "value": "United States"
+   },
+   {
+    "type": "STRING",
+    "name": "Rarity",
+    "value": "Classic Collection"
+   },
+   {
+    "type": "STRING",
+    "name": "Illustrator",
+    "value": "Naoyo Kimura"
+   },
+   {
+    "type": "STRING",
+    "name": "Card Type",
+    "value": "Colorless"
+   },
+   {
+    "type": "STRING",
+    "name": "Character",
+    "value": "Lugia"
+   },
+   {
+    "type": "STRING",
+    "name": "Card ID",
+    "value": "75A2AD4612D77517B3CC"
+   }
+  ],
+  "shippingOptions": [
+   {
+    "shippingServiceCode": "USPS Ground Advantage",
+    "trademarkSymbol": "\u00ae",
+    "shippingCarrierCode": "USPS",
+    "type": "Standard Shipping",
+    "shippingCost": {
+     "value": "6.00",
+     "currency": "USD"
+    },
+    "quantityUsedForEstimate": 1,
+    "minEstimatedDeliveryDate": "2027-01-06T10:00:00.000Z",
+    "maxEstimatedDeliveryDate": "2027-01-11T10:00:00.000Z",
+    "shipToLocationUsedForEstimate": {
+     "postalCode": "60601",
+     "country": "US"
+    },
+    "additionalShippingCostPerUnit": {
+     "value": "1.00",
+     "currency": "USD"
+    },
+    "shippingCostType": "FIXED"
+   }
+  ],
+  "itemWebUrl": "https://www.ebay.com/itm/407444177745",
+  "categoryPath": "Toys & Hobbies|Collectible Card Games|CCG Individual Cards",
+  "estimatedAvailabilities": [
+   {
+    "deliveryOptions": [
+     "SHIP_TO_HOME"
+    ],
+    "estimatedAvailabilityStatus": "IN_STOCK",
+    "estimatedAvailableQuantity": 1,
+    "estimatedSoldQuantity": 0,
+    "estimatedRemainingQuantity": 1
+   }
+  ]
+ }
+}

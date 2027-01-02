@@ -1,0 +1,187 @@
+{
+ "id": "019bff8b-8e0e-7604-a509-1fe366a91ca8",
+ "name": "Gyarados",
+ "cardNumber": "34/108",
+ "set": {
+  "slug": "xy-evolutions",
+  "name": "XY - Evolutions"
+ },
+ "variant": "Reverse_Holofoil",
+ "rarity": "Holo Rare",
+ "productType": "single",
+ "productFamily": "card",
+ "image": "https://cdn.poketrace.com/cards/eef0c72cc429ce7d.webp",
+ "game": "pokemon",
+ "market": "US",
+ "currency": "USD",
+ "refs": {
+  "tcgplayerId": "124047",
+  "cardmarketId": null
+ },
+ "marketplaceUrls": {
+  "tcgplayer": "https://www.tcgplayer.com/product/124047",
+  "cardmarket": null,
+  "ebay": "https://www.ebay.com/sch/i.html?_nkw=Gyarados+XY+-+Evolutions+34%2F108+Reverse_Holofoil&_sacat=0&_from=R40"
+ },
+ "prices": {
+  "ebay": {
+   "DAMAGED": {
+    "avg": 1.85,
+    "low": 1.85,
+    "high": 1.85,
+    "lastUpdated": "2026-12-25T00:00:00.000Z",
+    "avg1d": 2.99,
+    "avg7d": 3.01,
+    "avg30d": 3.01,
+    "median3d": 1.85,
+    "median7d": 1.85,
+    "median30d": 2.99,
+    "saleCount": 10,
+    "approxSaleCount": true
+   },
+   "HEAVILY_PLAYED": {
+    "avg": 5.86,
+    "low": 5.86,
+    "high": 5.86,
+    "lastUpdated": "2026-12-17T00:00:00.000Z",
+    "avg1d": 3.99,
+    "avg7d": 5.13,
+    "avg30d": 5.13,
+    "median3d": 5.86,
+    "median7d": 5.86,
+    "median30d": 5.54,
+    "saleCount": 8,
+    "approxSaleCount": true
+   },
+   "LIGHTLY_PLAYED": {
+    "avg": 10,
+    "low": 10,
+    "high": 10,
+    "lastUpdated": "2026-12-29T00:00:00.000Z",
+    "avg1d": 8.39,
+    "avg7d": 9.195,
+    "avg30d": 9.148334,
+    "median3d": 9.195,
+    "median7d": 9.195,
+    "median30d": 9.48,
+    "saleCount": 63,
+    "approxSaleCount": true
+   },
+   "MINT": {
+    "avg": 9,
+    "low": 9,
+    "high": 9,
+    "lastUpdated": "2026-12-22T00:00:00.000Z",
+    "avg1d": 11.99,
+    "avg7d": 10.495,
+    "avg30d": 10.495,
+    "median3d": 9,
+    "median7d": 9,
+    "median30d": 10.495,
+    "saleCount": 7,
+    "approxSaleCount": true
+   },
+   "MODERATELY_PLAYED": {
+    "avg": 5.99,
+    "low": 5.99,
+    "high": 5.99,
+    "lastUpdated": "2026-12-29T00:00:00.000Z",
+    "avg1d": 6,
+    "avg7d": 5.995,
+    "avg30d": 6.98,
+    "median3d": 5.99,
+    "median7d": 5.995,
+    "median30d": 6.125,
+    "saleCount": 22,
+    "approxSaleCount": true
+   },
+   "NEAR_MINT": {
+    "avg": 9.99,
+    "low": 9.99,
+    "high": 9.99,
+    "lastUpdated": "2026-12-31T00:00:00.000Z",
+    "avg1d": 10.845,
+    "avg7d": 10.1725,
+    "avg30d": 12.215625,
+    "median3d": 10.2,
+    "median7d": 10.31,
+    "median30d": 11.49,
+    "saleCount": 167,
+    "approxSaleCount": true
+   }
+  },
+  "tcgplayer": {
+   "DAMAGED": {
+    "avg": 1.93,
+    "low": 1.76,
+    "high": 5,
+    "lastUpdated": "2027-01-02T00:00:00.000Z",
+    "avg1d": 1.76,
+    "avg7d": 1.7842857,
+    "avg30d": 1.7790322,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 58,
+    "approxSaleCount": false
+   },
+   "HEAVILY_PLAYED": {
+    "avg": 3.21,
+    "low": 3.21,
+    "high": 3.21,
+    "lastUpdated": "2027-01-02T00:00:00.000Z",
+    "avg1d": 3.21,
+    "avg7d": 3.21,
+    "avg30d": 3.054516,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 83,
+    "approxSaleCount": false
+   },
+   "LIGHTLY_PLAYED": {
+    "avg": 7.57,
+    "low": 9.83,
+    "high": 9.83,
+    "lastUpdated": "2027-01-02T00:00:00.000Z",
+    "avg1d": 7.44,
+    "avg7d": 7.444286,
+    "avg30d": 7.4841933,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 593,
+    "approxSaleCount": false
+   },
+   "MODERATELY_PLAYED": {
+    "avg": 5.99,
+    "low": 5.99,
+    "high": 5.99,
+    "lastUpdated": "2027-01-02T00:00:00.000Z",
+    "avg1d": 5.99,
+    "avg7d": 6.0385714,
+    "avg30d": 5.732258,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 261,
+    "approxSaleCount": false
+   },
+   "NEAR_MINT": {
+    "avg": 10.85,
+    "low": 10.85,
+    "high": 10.85,
+    "lastUpdated": "2027-01-02T00:00:00.000Z",
+    "avg1d": 10.85,
+    "avg7d": 10.851429,
+    "avg30d": 10.682903,
+    "median3d": null,
+    "median7d": null,
+    "median30d": null,
+    "saleCount": 928,
+    "approxSaleCount": false
+   }
+  }
+ },
+ "lastUpdated": "2027-01-02T14:49:47.147Z"
+}
